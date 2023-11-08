@@ -1,6 +1,6 @@
 # [📚 제이너리 Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
 
---- 
+ 
 # Tech Posts
 
 - [[기술 포스트|기술-포스트]]
