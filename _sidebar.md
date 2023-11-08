@@ -1,20 +1,40 @@
-[홈]()
+[📚 제이너리 Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
+
+--- 
+# Tech Posts
+
+- [[기술 포스트|기술-포스트]]
 
 ---
 
-라운드 룰
+# 프로젝트 소개
+
+- [[🧾 기획서|기획서]]
+- [[🎨 figma|figma]]
+- [[🚦API 명세|API-명세]]
 
 ---
 
+# Ground Rule
 
-Daily Scrum
+- [[🫂 팀 규칙|팀-규칙]]
 
-K026 윤찬
 
-K020 신유빈
+---
 
-K041 최지웅
+# 데일리 스크럼 및 회고
 
-J033 김지영
+<details>
+<summary>1주차</summary>
+<div markdown="1">
 
-J161 하준수
+- [[1️⃣ Day 1|day01scrum]]
+- [[2️⃣ Day 2|day02scrum]]
+- [[3️⃣ Day 3|day03scrum]]
+- [[4️⃣ Day 4|day04scrum]]
+- [[1주차 멘토링 일지|1주차-멘토링-일지]]
+
+</div>
+</details>
+
+
