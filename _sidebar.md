@@ -1,4 +1,4 @@
-<font size=5>글자 크기</font>
+<p style="font-size:30px">글자 크기 : 50px</p>
 
 ---
 
