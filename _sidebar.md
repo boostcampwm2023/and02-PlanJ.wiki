@@ -1,7 +1,9 @@
-<font size=2>글자 크기</font>
+<font size=5>글자 크기</font>
+
 ---
 
 **그라운드 룰**
+
 ---
 
 
