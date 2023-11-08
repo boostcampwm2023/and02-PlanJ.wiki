@@ -1,4 +1,4 @@
-[📚 제이너리 Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
+# [📚 제이너리 Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
 
 --- 
 # Tech Posts
@@ -9,7 +9,7 @@
 
 # 프로젝트 소개
 
-- [[🧾 기획서|기획서]]
+- [[🧾 기획서|https://free-metal-451.notion.site/931f1bf5f4eb47b4b2a1347711256b27?pvs=4]]
 - [[🎨 figma|figma]]
 - [[🚦API 명세|API-명세]]
 
@@ -18,7 +18,6 @@
 # Ground Rule
 
 - [[🫂 팀 규칙|팀-규칙]]
-
 
 ---
 
