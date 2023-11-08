@@ -1,4 +1,4 @@
-**홈**
+[홈](https://github.com/boostcampwm2023/and02-MyTodoList/wiki/_sidebar/_edit)
 
 **그라운드 룰**
 
