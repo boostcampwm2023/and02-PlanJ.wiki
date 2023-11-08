@@ -1,6 +1,6 @@
-[홈](https://github.com/boostcampwm2023/and02-MyTodoList/wiki/_sidebar/_edit)
+홈
 
-**그라운드 룰**
+### ## **그라운드 룰**
 
 **Daily Scrum**
 
