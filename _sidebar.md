@@ -37,6 +37,8 @@
 </div>
 </details>
 
+---
+
 # 주간 회고 모음
 
 <details>
