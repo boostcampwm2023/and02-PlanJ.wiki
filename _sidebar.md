@@ -28,10 +28,10 @@
 <summary>1주차</summary>
 <div markdown="1">
 
-- [[1️⃣ Day 1|1일차]]
-- [[2️⃣ Day 2|2일차]]
-- [[3️⃣ Day 3|3일차]]
-- [[4️⃣ Day 4|4일차]]
+- [[1️⃣ Day 1|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#1%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[2️⃣ Day 2|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#2%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[3️⃣ Day 3|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#3%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[4️⃣ Day 4|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#4%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
 - [[1주차 멘토링 일지|1주차-멘토링-일지]]
 
 </div>
