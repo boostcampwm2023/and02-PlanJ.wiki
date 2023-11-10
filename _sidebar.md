@@ -10,7 +10,7 @@
 # 프로젝트 소개
 
 - [[🧾 기획서|https://free-metal-451.notion.site/931f1bf5f4eb47b4b2a1347711256b27?pvs=4]]
-- [[🎨 figma|figma]]
+- [[🎨 figma|https://www.figma.com/file/KqMXmZMlsOcWORVrjwDlA0/%EC%A0%9C%EC%9D%B4%EC%96%B4%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?type=design&node-id=0-1&mode=design&t=juE1KJjO1lURP0SA-0]]
 - [[🚦API 명세|API-명세]]
 
 ---
