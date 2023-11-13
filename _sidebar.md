@@ -37,6 +37,20 @@
 </div>
 </details>
 
+
+<details>
+<summary>2주차</summary>
+<div markdown="1">
+
+- [[Day 6|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#6%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 7|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#7%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 8|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#8%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 9|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#9%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[2주차 멘토링 일지|2주차-멘토링-일지]]
+
+</div>
+</details>
+
 ---
 
 # 주간 회고 모음
