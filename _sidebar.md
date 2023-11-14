@@ -1,4 +1,4 @@
-# [📚 제이어리 Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
+# [📚 PlanJ Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
 
  
 # Tech Posts
