@@ -213,6 +213,39 @@
 
 # 7일차 데일리 스크럼
 
+
+# 데일리 스크럼
+
+- Github Project 생성, 이슈 관리
+    - 이번 주 관련된 이슈들을 생성
+        - 로그인, 메인화면, 회원가입 부분 이슈 생성
+- 라벨, 마일스톤, 이번주 관련된 이슈들을 생성 후 Github Project에 저장
+
+### 라벨 목록
+
+- 안드로이드, 백엔드 구분
+- 중요도 Could, Should, Must로 단계 분리
+- 깃 컨벤션 라벨들을 사용
+
+<img width="1227" alt="1" src="https://github.com/boostcampwm2023/and02-PlanJ/assets/56026214/44a14eae-7778-4784-b187-ea4eecad8bec">
+
+
+### 마일스톤
+
+- 주요 기능들을 정리
+- main - 주요 화면(일정들을 볼 수 있는 부분)
+- signup - 회원가입
+- login - 로그인
+- widget - 위젯 관련
+- setting - 설정 화면 전체
+- category - 일정들을 카테고리별로 분류하는 부분 구현 관련
+- alarm - 사용자 알람 부분 관련 기능들
+- schedule - 사용자 일정관련 부분들 구현
+
+<img width="508" alt="2" src="https://github.com/boostcampwm2023/and02-PlanJ/assets/56026214/521e2b22-7109-4c34-9f1d-38352bd8d770">
+
+
+
 # 8일차 데일리 스크럼
 
 # 9일차 데일리 스크럼
