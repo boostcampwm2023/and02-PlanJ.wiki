@@ -162,6 +162,55 @@
 
 # 6일차 데일리 스크럼
 
+# 데일리 스크럼
+
+- 피그마, 백로그 작성한 것 확인
+
+# 이번주 계획
+
+- 프로젝트 공통 부분 개발
+- 화면 구현 계획
+    - 로그인
+    - 회원가입
+    - 메인 화면 중 일정 볼 수 있는 화면 구현
+- 추가 여유 있으면 일정 만드는 것까지 구현할 계획
+
+# 안드로이드
+
+- 안드로이드 프로젝트 초기화 및 주요 라이브러리 적용
+    - 버전 카탈로그를 통해 라이브러리 적용
+    - hilt 적용
+    - 주요 라이브러리 설정 (retrofit, room 등)
+- 프로젝트 코드 관련 아이디 및 함수 컨벤션 관련 얘기
+
+```xml
+<!--
+        어떤뷰속성_화면이름_어떤역할인지
+        android:id="@+id/et_login_id"
+
+        Button : btn
+        TextView : tv
+        EditTextView : et
+        ImageView : iv
+        ProgressBar : pb
+        Layout : layout
+        recyclerView : rv
+        toolbar : tb
+        FragmentContainerView : fragment_container
+        nestedScrollView : nsv
+        viewPager = vp
+    -->
+```
+
+## 백엔드
+
+- 마스터 클래스 때 배운 VPC를 할 것인지?
+- 반복 설정에 대한 DB 스키마 정의
+    - 일정마다 데이터를 추가
+    - 일정 하나에서 반복까지 관리
+
+</aside>
+
 # 7일차 데일리 스크럼
 
 # 8일차 데일리 스크럼
