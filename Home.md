@@ -11,8 +11,12 @@
 <td align="center"><a href="https://github.com/heyera"><img src="https://github.com/heyera.png" width="100px;" alt=""/><br /><sub><b>최지웅</b></sub></a><br /></td>
 <td align="center"><a href="https://github.com/ganjanggejang"><img src="https://github.com/ganjanggejang.png" width="100px;" alt=""/><br /><sub><b>하준수</b></sub></a><br /></td>
 </tr>
+<tr align="center">
+<td>Back-End</td>
+<td>Android</td>
+<td>Android</td>
+<td>Android</td>
+<td>Back-End</td>
+</tr>
 </tbody>
 </table>
-
-
-
