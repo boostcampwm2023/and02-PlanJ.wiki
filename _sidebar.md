@@ -79,6 +79,34 @@
 </div>
 </details>
 
+
+<details>
+<summary>5주차</summary>
+<div markdown="1">
+
+- [[Day 21|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#21%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 22|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#22%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 23|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#23%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 24|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#24%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[5주차 멘토링 일지|5주차-멘토링-일지]]
+
+</div>
+</details>
+
+
+<details>
+<summary>6주차</summary>
+<div markdown="1">
+
+- [[Day 26|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#26%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 27|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#27%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 28|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#28%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[Day 29|https://github.com/boostcampwm2023/and02-MyTodoList/wiki/Daily-scrum#29%EC%9D%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC]]
+- [[6주차 멘토링 일지|6주차-멘토링-일지]]
+
+</div>
+</details>
+
 ---
 # 주간 회고 모음
 
