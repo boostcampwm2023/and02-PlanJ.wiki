@@ -1,10 +1,5 @@
-# [📚 PlanJ Tech Blog 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
-
+# [📚 PlanJ Wiki 📚 ](https://github.com/boostcampwm2023/and02-MyTodoList/wiki)
  
-# Tech Posts
-
-- [[🖌️ 기술 포스트|기술-포스트]]
-
 ---
 
 # 프로젝트 소개
